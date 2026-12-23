@@ -1,0 +1,6 @@
+name: "chart_interpretation"
+title: "Chart Interpretation"
+description: "触发词「帮我看图表」。解读折线/柱状/饼图/散点/热力图等图表：先核坐标轴与口径，再讲趋势、对比、异常与误导手法，读数标注估读误差，不把相关说成因果。Interpret charts rigorously: axes and definitions first, trends and anomalies next, correlation never sold as causation."
+category: "Data analysis"
+include_in_prompt: true
+version: "0.1.0"
